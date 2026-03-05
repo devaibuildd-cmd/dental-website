@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Dental Clinic | Best Dental Clinic</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-tooth logo-icon"></i>
+                <span class="logo-text">Clove Dentals</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#treatments">Treatments</a>
+                <a href="#about">About</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <a href="#booking" class="btn btn-primary nav-cta">Book Appointment</a>
+
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+
+        <div class="container hero-container grid">
+            <div class="hero-content">
+                <span class="badge">Trusted by 5,000+ Patients in Delhi</span>
+                <h1>Smile With <br><span class="highlight-text">Confidence</span></h1>
+                <p class="hero-subtitle">Experience advanced, pain-free dental care in a state-of-the-art luxury
+                    environment. Your perfect smile starts here.</p>
+
+                <div class="hero-cta-group">
+                    <a href="#booking" class="btn btn-primary">
+                        Book Appointment <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#treatments" class="btn btn-secondary">
+                        View Treatments
+                    </a>
+                </div>
+
+                <!-- Floating Trust Info -->
+                <div class="trust-indicator-small glass">
+                    <div class="avatar-group">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Patient">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Patient">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Patient">
+                        <div class="avatar-more">+5k</div>
+                    </div>
+                    <div class="trust-text">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span>4.9/5 Google Reviews</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="hero-image-inner glass">
+                    <img src="assets/hero_dentist.png" alt="Modern Dental Clinic" class="hero-img">
+
+                    <!-- Floating appointment card UI -->
+                    <div class="floating-card glass animation-float">
+                        <div class="card-icon">
+                            <i class="fa-regular fa-calendar-check"></i>
+                        </div>
+                        <div class="card-text">
+                            <strong>Available Today</strong>
+                            <span>Book Consultation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Row -->
+    <section class="trust-row">
+        <div class="container">
+            <div class="trust-grid glass">
+                <div class="trust-item">
+                    <i class="fa-solid fa-users trust-icon"></i>
+                    <div class="trust-info">
+                        <h3>5000+</h3>
+                        <p>Happy Patients</p>
+                    </div>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <i class="fa-brands fa-google trust-icon" style="color:#d93025"></i>
+                    <div class="trust-info">
+                        <h3>4.9 Rating</h3>
+                        <p>Google Reviews</p>
+                    </div>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <i class="fa-solid fa-award trust-icon"></i>
+                    <div class="trust-info">
+                        <h3>10+ Years</h3>
+                        <p>Experience</p>
+                    </div>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <i class="fa-solid fa-tooth trust-icon"></i>
+                    <div class="trust-info">
+                        <h3>Advanced</h3>
+                        <p>Dental Technology</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Treatments Section -->
+    <section id="treatments" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Our Services</span>
+                <h2>Advanced Dental <span class="highlight-text">Treatments</span></h2>
+                <p>We offer a comprehensive range of high-quality dental services to give you the perfect smile.</p>
+            </div>
+
+            <div class="treatments-grid">
+                <!-- Treatment 1 -->
+                <div class="treatment-card glass">
+                    <div class="t-icon-wrapper">
+                        <i class="fa-solid fa-tooth"></i>
+                    </div>
+                    <h3>Dental Implants</h3>
+                    <p>Permanent, natural-looking replacements for missing teeth that look and feel like your own.</p>
+                    <a href="#" class="t-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Treatment 2 -->
+                <div class="treatment-card glass">
+                    <div class="t-icon-wrapper">
+                        <i class="fa-regular fa-gem"></i>
+                    </div>
+                    <h3>Teeth Whitening</h3>
+                    <p>Professional whitening treatments to safely and effectively brighten your smile in one visit.</p>
+                    <a href="#" class="t-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Treatment 3 -->
+                <div class="treatment-card glass">
+                    <div class="t-icon-wrapper">
+                        <i class="fa-solid fa-teeth-open"></i>
+                    </div>
+                    <h3>Braces & Aligners</h3>
+                    <p>Clear aligners and traditional braces to comfortably straighten misaligned teeth.</p>
+                    <a href="#" class="t-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Treatment 4 -->
+                <div class="treatment-card glass">
+                    <div class="t-icon-wrapper">
+                        <i class="fa-solid fa-suitcase-medical"></i>
+                    </div>
+                    <h3>Root Canal</h3>
+                    <p>Painless root canal therapy to save infected teeth and relieve severe dental pain.</p>
+                    <a href="#" class="t-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Treatment 5 -->
+                <div class="treatment-card glass">
+                    <div class="t-icon-wrapper">
+                        <i class="fa-regular fa-face-smile"></i>
+                    </div>
+                    <h3>Smile Makeover</h3>
+                    <p>Complete cosmetic redesign combining multiple treatments for your dream smile.</p>
+                    <a href="#" class="t-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Treatment 6 -->
+                <div class="treatment-card glass">
+                    <div class="t-icon-wrapper">
+                        <i class="fa-solid fa-child"></i>
+                    </div>
+                    <h3>Pediatric Dentistry</h3>
+                    <p>Gentle and friendly dental care specialized for children and young adults.</p>
+                    <a href="#" class="t-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container grid about-container">
+            <div class="about-image-col">
+                <div class="about-image-wrapper glass">
+                    <img src="assets/dentist.png" alt="Dr. Sharma" class="about-img">
+                    <div class="experience-badge glass">
+                        <span class="exp-number">15+</span>
+                        <span class="exp-text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content-col">
+                <span class="badge">Meet Our Expert</span>
+                <h2>Dr. Anil <span class="highlight-text">Sharma</span></h2>
+                <h3 class="dentist-role">Chief Dental Surgeon & Implantologist</h3>
+                <p>With over a decade of experience in advanced dentistry, Dr. Sharma is dedicated to providing
+                    world-class, pain-free dental care. He specializes in cosmetic smile design and complex full-mouth
+                    rehabilitation.</p>
+                <p>His philosophy combines state-of-the-art technology with compassionate care to ensure every patient
+                    leaves with a confident, healthy smile.</p>
+
+                <ul class="credentials-list">
+                    <li><i class="fa-solid fa-check-circle"></i> MDS - Prosthodontics (AIIMS)</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Fellowship in Implantology (USA)</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Member of Indian Dental Association</li>
+                </ul>
+
+                <div class="signature-area">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Signature_of_John_Hancock.svg"
+                        alt="Signature" class="signature-img" style="filter: invert(0.5); opacity: 0.5; width: 150px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before / After Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Real Results</span>
+                <h2>Smile <span class="highlight-text">Transformations</span></h2>
+                <p>See the life-changing results of our specialized cosmetic and restorative treatments.</p>
+            </div>
+
+            <div class="ba-slider-container glass">
+                <div class="ba-slider" id="baSlider">
+                    <div class="ba-image ba-before"
+                        style="background-image: url('assets/before_after_smile.png'); filter: sepia(30%) contrast(85%) brightness(90%);">
+                    </div>
+                    <div class="ba-image ba-after" style="background-image: url('assets/before_after_smile.png');">
+                    </div>
+                    <div class="ba-slider-handle" id="baHandle">
+                        <div class="handle-line"></div>
+                        <div class="handle-button">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="ba-labels">
+                    <span class="label-before">Before</span>
+                    <span class="label-after">After</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Features -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Why Choose Us</span>
+                <h2>Unmatched Dental <span class="highlight-text">Excellence</span></h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card glass">
+                    <i class="fa-solid fa-face-smile-beam feature-icon"></i>
+                    <h4>Pain-Free Treatment</h4>
+                    <p>Advanced techniques and anesthesia for a comfortable experience.</p>
+                </div>
+                <div class="feature-card glass">
+                    <i class="fa-solid fa-microscope feature-icon"></i>
+                    <h4>Modern Equipment</h4>
+                    <p>State-of-the-art diagnostic and treatment technology.</p>
+                </div>
+                <div class="feature-card glass">
+                    <i class="fa-solid fa-user-doctor feature-icon"></i>
+                    <h4>Experienced Dentists</h4>
+                    <p>Highly qualified specialists for every dental procedure.</p>
+                </div>
+                <div class="feature-card glass">
+                    <i class="fa-solid fa-spray-can-sparkles feature-icon"></i>
+                    <h4>Sterile Environment</h4>
+                    <p>Strict international sterilization protocols for your safety.</p>
+                </div>
+                <div class="feature-card glass">
+                    <i class="fa-solid fa-hand-holding-dollar feature-icon"></i>
+                    <h4>Affordable Pricing</h4>
+                    <p>Transparent and competitive pricing with easy payment options.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="reviews" class="section-padding bg-light overflow-hidden">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Patient Stories</span>
+                <h2>What Our Patients <span class="highlight-text">Say</span></h2>
+            </div>
+
+            <div class="testimonials-carousel">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card glass">
+                        <div class="t-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="t-text">"Absolutely the best dental experience I've ever had. The clinic is incredibly
+                            beautiful and the staff made me feel so calm. Dr. Sharma's implant procedure was entirely
+                            painless."</p>
+                        <div class="t-author">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya K.">
+                            <div>
+                                <h5>Priya K.</h5>
+                                <span><i class="fa-brands fa-google text-blue"></i> Google Review</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card glass">
+                        <div class="t-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="t-text">"I traveled from out of state just for my smile makeover here. The results
+                            exceeded my expectations. State-of-the-art facility and truly world-class care."</p>
+                        <div class="t-author">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul M.">
+                            <div>
+                                <h5>Rahul M.</h5>
+                                <span><i class="fa-brands fa-google text-blue"></i> Google Review</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card glass">
+                        <div class="t-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="t-text">"Their pediatric dentistry is amazing. My daughter used to be terrified of the
+                            dentist, but the team here was so gentle and patient. She actually looks forward to her
+                            visits now."</p>
+                        <div class="t-author">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Anjali D.">
+                            <div>
+                                <h5>Anjali D.</h5>
+                                <span><i class="fa-brands fa-google text-blue"></i> Google Review</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="c-btn" id="prevReview"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="c-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="c-btn" id="nextReview"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinic Interior Gallery -->
+    <section class="section-padding">
+        <div class="container text-center">
+            <span class="badge">Our Facility</span>
+            <h2 class="mb-5">Experience <span class="highlight-text">Luxury</span></h2>
+
+            <div class="gallery-grid mt-5">
+                <div class="gallery-item glass large">
+                    <img src="assets/clinic_interior.png" alt="Clinic Interior">
+                </div>
+                <div class="gallery-item glass">
+                    <img src="assets/hero_dentist.png" alt="Consultation Room">
+                </div>
+                <div class="gallery-item glass">
+                    <img src="assets/dentist.png" alt="Equipment">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section section-padding">
+        <div class="container grid booking-container">
+            <div class="booking-content glass">
+                <span class="badge">Reserve Your Slot</span>
+                <h2>Book Your Dental <br><span class="highlight-text">Consultation</span></h2>
+                <p>Take the first step towards a healthier, brighter smile. Fill out the form and our team will get back
+                    to you with a confirmed slot.</p>
+                <div class="booking-features">
+                    <div class="bf-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <span>No waiting</span>
+                    </div>
+                    <div class="bf-item">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>Instant confirmation</span>
+                    </div>
+                </div>
+            </div>
+            <div class="booking-form-wrapper glass">
+                <form id="bookingForm" class="booking-form">
+                    <div class="input-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="+91 xxxxx xxxxx" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="treatment">Interested Treatment</label>
+                        <select id="treatment" required>
+                            <option value="" disabled selected>Select a treatment</option>
+                            <option value="implants">Dental Implants</option>
+                            <option value="whitening">Teeth Whitening</option>
+                            <option value="braces">Braces & Aligners</option>
+                            <option value="checkup">General Checkup</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 mt-3 submit-btn">Confirm Appointment <i
+                            class="fa-solid fa-check"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Footer -->
+    <footer id="contact" class="footer">
+        <div class="container grid footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-tooth logo-icon"></i>
+                    <span class="logo-text text-white">Clove Dentals</span>
+                </a>
+                <p class="mt-3">Premium dental care focusing on advanced technology, comfort, and breathtaking results.
+                </p>
+                <div class="social-links mt-4">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#treatments">Treatments</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Luxury Lane, South Delhi, India 110016</li>
+                    <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fa-solid fa-envelope"></i> hello@lumieredental.in</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <ul class="hours-list">
+                    <li><span>Mon - Fri:</span> 09:00 AM - 08:00 PM</li>
+                    <li><span>Saturday:</span> 09:00 AM - 05:00 PM</li>
+                    <li><span>Sunday:</span> Emergency Only</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Clove Dentals. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Fixed Mobile CTA -->
+    <div class="mobile-cta">
+        <a href="tel:+919876543210" class="m-btn m-call"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/919876543210" target="_blank" class="m-btn m-whatsapp"><i
+                class="fa-brands fa-whatsapp"></i></a>
+        <a href="#booking" class="m-btn m-book">Book Now</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
